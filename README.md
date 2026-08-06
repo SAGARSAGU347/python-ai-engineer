@@ -1,13 +1,27 @@
-# Day 1 Python Project
+# Python AI Engineer
 
-This is a starter Python project structure for Day 1.
+A professional Python project created as part of my AI Engineer Bootcamp.
 
-## Structure
-- src/ - application source code
-- tests/ - test files
-- docs/ - documentation
+## Features
 
-## Run
-```bash
-python main.py
-```
+- Clean Project Structure
+- Virtual Environment
+- Git & GitHub
+- Professional Development Setup
+
+## Folder Structure
+
+src/
+tests/
+docs/
+assets/
+
+## Technologies
+
+- Python
+- Git
+- VS Code
+
+## Author
+
+Sagar G
