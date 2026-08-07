@@ -1,0 +1,5 @@
+[project]
+name = "student-marks-analyzer"
+version = "1.0.0"
+description = "A Python project to analyze student marks using functions, dictionaries, and modular programming."
+requires-python = ">=3.10"
